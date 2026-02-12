@@ -1,0 +1,20 @@
+[package]
+name = "space_invaders"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+glfw = "0.58"
+gl = "0.14"
+glam = "0.29"
+image = "0.25"
+thiserror = "2.0"
+rand = "0.8"
+
+[dependencies.rodio]
+version = "0.20"
+optional = true
+
+[features]
+default = ["audio"]
+audio = ["rodio"]
