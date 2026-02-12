@@ -1,1 +1,8 @@
 /target
+*.png
+*.jpg
+*.jpeg
+nul
+*.md
+!README.md
+!CLAUDE.md
